@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="ROVE Project: recorrer la vida dejando huella. Historias, experiencias e iniciativas que conectan personas y transforman comunidades. Impulsado por Henry Contreras Vásquez desde El Alto, Bolivia.">
-<meta name="keywords" content="ROVE Project, Henry Contreras Vásquez, Ruta Verde, Cambiemos el Futuro, El Alto, Bolivia, voluntariado, Tarjeta Verde, Ecopapelito">
+<meta name="keywords" content="ROVE Project, Henry Contreras Vásquez, Ruta Verde, Cambiemos el Futuro, El Alto, Bolivia, voluntariado, Tarjeta Verde, Ecopapelito, Recicla y Deja Huella, Shopping Ecológico">
 <meta name="author" content="Henry Contreras Vásquez">
 <meta property="og:title" content="ROVE Project — Recorrer la vida dejando huella">
 <meta property="og:description" content="No venimos solo a recorrer caminos: buscamos historias, conexiones y experiencias que dejen huella. Una filosofía impulsada por Henry Contreras Vásquez.">
@@ -41,6 +41,10 @@
 
   --copper: #C4915E;
   --copper-dark: #A6733F;
+  --orange-500: #E65100;
+  --orange-600: #D84315;
+  --orange-100: #FFCCBC;
+  --orange-50: #FBE9E7;
 
   --text-primary: #1A1A1A;
   --text-secondary: #5C4F3A;
@@ -81,7 +85,7 @@ button { cursor: pointer; border: none; font-family: inherit; font-size: inherit
 input, textarea, select { font-family: inherit; font-size: inherit; }
 ul { list-style: none; }
 
-.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
 .section { padding: 96px 0; }
 .section-label {
   font-size: 12px; font-weight: 700; text-transform: uppercase;
@@ -118,7 +122,7 @@ ul { list-style: none; }
 .navbar.scrolled { box-shadow: var(--shadow-sm); }
 .navbar .container {
   display: flex; align-items: center; justify-content: space-between;
-  height: 100%; max-width: 1280px;
+  height: 100%;
 }
 .nav-logo {
   display: flex; align-items: center; gap: 10px;
@@ -131,9 +135,9 @@ ul { list-style: none; }
   border-radius: var(--radius-sm); display: flex; align-items: center;
   justify-content: center; color: white; font-weight: 900; font-size: 18px;
 }
-.nav-links { display: flex; align-items: center; gap: 26px; }
+.nav-links { display: flex; align-items: center; gap: 20px; }
 .nav-links a {
-  font-size: 14px; font-weight: 500; color: var(--text-secondary);
+  font-size: 13px; font-weight: 600; color: var(--text-secondary);
   position: relative; padding: 6px 0; transition: var(--transition);
 }
 .nav-links a::after {
@@ -141,7 +145,7 @@ ul { list-style: none; }
   height: 2px; background: var(--green-600); border-radius: 1px;
   transition: var(--transition);
 }
-.nav-links a:hover, .nav-links a.active { color: var(--green-800); font-weight: 600; }
+.nav-links a:hover, .nav-links a.active { color: var(--green-800); font-weight: 700; }
 .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
 
 .nav-actions { display: flex; align-items: center; gap: 10px; }
@@ -160,8 +164,8 @@ ul { list-style: none; }
 .nav-cta {
   display: flex; align-items: center; gap: 8px;
   background: var(--green-800); color: white;
-  padding: 10px 20px; border-radius: 50px;
-  font-size: 14px; font-weight: 600;
+  padding: 10px 18px; border-radius: 50px;
+  font-size: 13px; font-weight: 600;
   transition: var(--transition-spring);
 }
 .nav-cta:hover { background: var(--green-700); transform: scale(1.03); }
@@ -175,13 +179,13 @@ ul { list-style: none; }
    HERO & IDENTITY
    ═══════════════════════════════════════════════ */
 .hero {
-  min-height: 92vh; display: flex; align-items: center;
-  padding: calc(var(--nav-height) + 40px) 0 70px;
+  min-height: 90vh; display: flex; align-items: center;
+  padding: calc(var(--nav-height) + 30px) 0 70px;
   background: radial-gradient(ellipse 80% 60% at 50% 40%, var(--green-50) 0%, var(--sand-50) 75%);
   position: relative; overflow: hidden;
 }
 .hero-grid {
-  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px;
+  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px;
   align-items: center;
 }
 .hero-badge {
@@ -194,8 +198,8 @@ ul { list-style: none; }
 .hero-badge i { color: var(--green-600); }
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(38px, 5.8vw, 66px);
-  font-weight: 900; line-height: 1.08;
+  font-size: clamp(36px, 5.2vw, 62px);
+  font-weight: 900; line-height: 1.1;
   color: var(--green-950); margin-bottom: 24px;
   letter-spacing: -0.5px;
 }
@@ -204,14 +208,14 @@ ul { list-style: none; }
   position: relative;
 }
 .hero-text {
-  font-size: 18px; color: var(--text-secondary);
+  font-size: 17px; color: var(--text-secondary);
   line-height: 1.75; margin-bottom: 36px; max-width: 560px;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 14px 26px; border-radius: 50px;
-  font-weight: 600; font-size: 15px;
+  font-weight: 600; font-size: 14px;
   transition: var(--transition-spring);
 }
 .btn-primary { background: var(--green-800); color: white; }
@@ -221,45 +225,92 @@ ul { list-style: none; }
 .btn-gold { background: var(--copper); color: white; }
 .btn-gold:hover { background: var(--copper-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(196,145,94,0.3); }
 
-.hero-visual { position: relative; display: flex; align-items: center; justify-content: center; }
+/* CORRECCIÓN ESPACIO FOTO DE PORTADA */
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
 .hero-visual-card {
-  background: white; border-radius: var(--radius-xl);
-  overflow: hidden; box-shadow: var(--shadow-lg);
-  aspect-ratio: 4/5; width: 100%; max-width: 420px;
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 12px;
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 440px;
   position: relative;
+  border: 1px solid var(--border);
+  transition: var(--transition);
 }
-.hero-visual-card .card-img {
-  width: 100%; height: 100%;
-  background: linear-gradient(135deg, var(--green-900) 0%, var(--green-700) 60%, var(--sand-500) 100%);
-  display: flex; align-items: flex-end; justify-content: center;
+.hero-visual-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(13,40,24,0.18);
+}
+.hero-visual-container {
+  width: 100%;
+  height: 480px;
+  border-radius: calc(var(--radius-xl) - 4px);
+  overflow: hidden;
   position: relative;
+  background: linear-gradient(135deg, var(--green-900) 0%, var(--green-800) 60%, var(--sand-600) 100%);
 }
-.hero-visual-card .card-img img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; object-position: center;
+.hero-visual-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
 }
-.hero-visual-card .card-img::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(13,40,24,0.88) 0%, rgba(13,40,24,0.2) 55%, transparent 100%);
+.hero-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(13,40,24,0.95) 0%, rgba(13,40,24,0.35) 55%, transparent 100%);
+  pointer-events: none;
   z-index: 1;
 }
-.hero-visual-card .card-inner {
-  position: relative; z-index: 2; padding: 32px; color: white; text-align: left; width: 100%;
+.hero-visual-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px;
+  color: var(--white);
+  z-index: 2;
+  text-align: left;
 }
-.hero-visual-card .card-inner h3 {
-  font-family: var(--font-display); font-size: 24px; font-weight: 700; margin-bottom: 6px;
+.hero-visual-content .hero-founder {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--sand-200);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
 }
-.hero-visual-card .card-inner p { font-size: 14px; opacity: 0.92; }
+.hero-visual-content h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--white);
+}
+.hero-visual-content p {
+  font-size: 13.5px;
+  opacity: 0.9;
+  line-height: 1.4;
+}
 
 .hero-floating {
   position: absolute; background: white;
-  border-radius: var(--radius-md); padding: 14px 18px;
+  border-radius: var(--radius-md); padding: 12px 16px;
   box-shadow: var(--shadow-md);
   display: flex; align-items: center; gap: 10px;
   font-size: 13px; font-weight: 600; z-index: 3;
 }
-.hero-floating.fl1 { top: 8%; right: -16px; }
-.hero-floating.fl2 { bottom: 12%; left: -24px; }
+.hero-floating.fl1 { top: 6%; right: -12px; }
+.hero-floating.fl2 { bottom: 8%; left: -20px; }
 .hero-floating .fl-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
 .hero-floating .fl-dot.green { background: var(--green-500); }
 .hero-floating .fl-dot.copper { background: var(--copper); }
@@ -291,6 +342,40 @@ ul { list-style: none; }
 }
 .inner-hero .section-label { justify-content: center; }
 .inner-hero .section-subtitle { margin: 0 auto; }
+
+/* ═══════════════════════════════════════════════
+   QUIÉNES SOMOS — JEFES DE ÁREA
+   ═══════════════════════════════════════════════ */
+.team-section { background: var(--sand-100); padding: 96px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 28px; margin-top: 48px; }
+.team-card {
+  background: var(--white); border-radius: var(--radius-lg); overflow: hidden;
+  border: 1px solid var(--border); display: flex; flex-direction: column;
+  transition: var(--transition);
+}
+.team-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+.team-img-box {
+  height: 290px; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--green-900), var(--green-700));
+  display: flex; align-items: center; justify-content: center; color: white;
+}
+.team-img-box img { width: 100%; height: 100%; object-fit: cover; }
+.team-img-box i { font-size: 64px; opacity: 0.35; }
+.team-badge {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--green-950); color: var(--sand-200);
+  padding: 5px 12px; border-radius: 50px; font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 1px;
+}
+.team-card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+.team-role { font-size: 11px; font-weight: 700; color: var(--copper-dark); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px; }
+.team-name { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: var(--green-950); margin-bottom: 8px; }
+.team-desc { font-size: 13.5px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px; }
+.team-footer {
+  margin-top: auto; display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 600; color: var(--green-800);
+  background: var(--green-50); padding: 5px 12px; border-radius: 50px;
+}
 
 /* ═══════════════════════════════════════════════
    RUTA VERDE: ACCIONES QUE DEJAN HUELLA
@@ -631,28 +716,116 @@ ul { list-style: none; }
 }
 
 /* ═══════════════════════════════════════════════
-   BLOG & CONTACT
+   ESTILOS ESPECÍFICOS: RECICLA Y DEJA HUELLA
    ═══════════════════════════════════════════════ */
-.blog-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(330px,1fr)); gap: 28px; }
-.blog-card {
-  background: white; border-radius: var(--radius-lg); overflow: hidden;
-  border: 1px solid var(--border); transition: var(--transition);
+.rec-intro-box {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-xl);
+  padding: 42px; margin-bottom: 56px; box-shadow: var(--shadow-sm);
 }
-.blog-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-.blog-card-img {
-  height: 190px; display: flex; align-items: center; justify-content: center;
-  font-size: 44px; color: white; overflow: hidden;
+.rec-intro-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+.rec-intro-badge {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--green-50);
+  color: var(--green-800); font-size: 12px; font-weight: 700; padding: 6px 14px;
+  border-radius: 50px; text-transform: uppercase; margin-bottom: 16px;
 }
-.blog-card-img img { width: 100%; height: 100%; object-fit: cover; }
-.blog-card-body { padding: 24px; }
-.blog-cat {
-  font-size: 11px; text-transform: uppercase; letter-spacing: 1px;
-  color: var(--green-700); font-weight: 700; margin-bottom: 8px;
+.rec-steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 64px; }
+.rec-step-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: 28px 24px; text-align: center; position: relative; transition: var(--transition);
 }
-.blog-card-body h4 { font-family: var(--font-display); font-size: 19px; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
-.blog-card-body p { font-size: 14px; color: var(--text-secondary); margin-bottom: 14px; line-height: 1.65; }
-.blog-meta { font-size: 12px; color: var(--text-muted); display: flex; gap: 14px; }
+.rec-step-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--green-400); }
+.rec-step-num {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+  width: 28px; height: 28px; background: var(--orange-500); color: white;
+  border-radius: 50%; font-size: 13px; font-weight: 700; display: flex;
+  align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(230,81,0,0.25);
+}
+.rec-step-icon {
+  width: 64px; height: 64px; border-radius: 50%; background: var(--green-50);
+  color: var(--green-700); font-size: 26px; display: flex; align-items: center;
+  justify-content: center; margin: 12px auto 18px;
+}
+.rec-step-card h4 { font-family: var(--font-display); font-size: 18px; color: var(--green-950); margin-bottom: 10px; }
+.rec-step-card p { font-size: 13px; color: var(--text-secondary); line-height: 1.55; }
 
+.rec-unit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-bottom: 64px; }
+.rec-unit-info { background: var(--green-950); color: white; padding: 42px; border-radius: var(--radius-xl); position: relative; overflow: hidden; }
+.rec-unit-info::before {
+  content: ''; position: absolute; top: -50px; right: -50px; width: 160px; height: 160px;
+  background: rgba(255,255,255,0.04); border-radius: 50%;
+}
+.rec-unit-info h3 { font-family: var(--font-display); font-size: 32px; color: var(--sand-200); margin-bottom: 16px; }
+.rec-unit-info p { font-size: 14.5px; color: rgba(255,255,255,0.82); line-height: 1.7; margin-bottom: 24px; }
+.rec-unit-features { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
+.rec-unit-feat { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.rec-unit-feat i { color: var(--copper); font-size: 16px; }
+
+.rec-form-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 36px; box-shadow: var(--shadow-sm); }
+.rec-form-box h3 { font-family: var(--font-display); font-size: 24px; color: var(--green-950); margin-bottom: 8px; }
+.rec-form-box p { font-size: 13.5px; color: var(--text-secondary); margin-bottom: 24px; }
+
+/* Tabla de Equivalencias */
+.rec-table-section { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 42px; margin-bottom: 64px; }
+.rec-table-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.rec-table-wrapper { overflow-x: auto; }
+.rec-table { width: 100%; border-collapse: collapse; text-align: left; }
+.rec-table th { background: var(--green-900); color: white; padding: 16px 20px; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+.rec-table td { padding: 16px 20px; border-bottom: 1px solid var(--border); font-size: 14px; color: var(--text-primary); }
+.rec-table tr:hover { background: var(--sand-50); }
+.rec-badge-ficha { display: inline-flex; align-items: center; gap: 6px; background: var(--orange-50); color: var(--orange-600); font-weight: 700; padding: 6px 14px; border-radius: 50px; font-size: 13px; }
+
+/* Shopping Ecológico */
+.shop-section { background: var(--sand-100); border-radius: var(--radius-xl); padding: 56px 42px; margin-bottom: 64px; border: 1px solid var(--border); }
+.shop-header { text-align: center; margin-bottom: 42px; }
+.shop-categories { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+.shop-cat-btn {
+  padding: 10px 22px; border-radius: 50px; font-size: 13px; font-weight: 700;
+  background: var(--white); border: 1px solid var(--border); color: var(--text-secondary);
+  transition: var(--transition);
+}
+.shop-cat-btn.active, .shop-cat-btn:hover { background: var(--orange-500); color: white; border-color: var(--orange-500); }
+.shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.shop-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden; display: flex; flex-direction: column; transition: var(--transition);
+}
+.shop-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.shop-card-img {
+  height: 180px; position: relative; background: var(--sand-100);
+  display: flex; align-items: center; justify-content: center; font-size: 44px; color: var(--green-800);
+}
+.shop-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.shop-card-badge {
+  position: absolute; top: 12px; left: 12px; background: var(--green-950); color: var(--sand-200);
+  padding: 4px 10px; border-radius: 50px; font-size: 10px; font-weight: 700; text-transform: uppercase;
+}
+.shop-card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+.shop-card-cat { font-size: 11px; font-weight: 700; color: var(--orange-600); text-transform: uppercase; margin-bottom: 6px; }
+.shop-card h4 { font-family: var(--font-display); font-size: 17px; color: var(--green-950); margin-bottom: 6px; }
+.shop-card p { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 14px; }
+.shop-fichas-price {
+  font-size: 18px; font-weight: 800; color: var(--orange-600); margin-top: auto;
+  display: flex; align-items: center; gap: 6px; margin-bottom: 14px;
+}
+.shop-fichas-price span { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+.shop-avail { font-size: 11px; color: var(--green-700); font-weight: 600; display: flex; align-items: center; gap: 4px; margin-bottom: 12px; }
+
+/* Panel Mi Huellita */
+.huellita-box { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 36px; margin-bottom: 42px; box-shadow: var(--shadow-sm); }
+.huellita-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 20px; }
+.huellita-user-info h4 { font-family: var(--font-display); font-size: 22px; color: var(--green-950); }
+.huellita-user-info p { font-size: 13px; color: var(--text-muted); }
+.huellita-fichas-badge { background: var(--orange-50); color: var(--orange-600); border: 1px solid var(--orange-100); padding: 12px 22px; border-radius: 50px; text-align: center; }
+.huellita-fichas-badge strong { font-size: 26px; display: block; line-height: 1; }
+.huellita-fichas-badge span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+.huellita-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+.huellita-stat-card { background: var(--sand-50); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px; text-align: center; }
+.huellita-stat-card span { font-size: 12px; color: var(--text-secondary); display: block; margin-bottom: 4px; }
+.huellita-stat-card strong { font-size: 16px; color: var(--green-950); }
+
+/* ═══════════════════════════════════════════════
+   CONTACT & SOCIAL
+   ═══════════════════════════════════════════════ */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
 .contact-form-card {
   background: white; padding: 36px; border-radius: var(--radius-lg);
@@ -696,1236 +869,4 @@ ul { list-style: none; }
 .footer-brand p { font-size: 14px; line-height: 1.7; max-width: 340px; }
 .footer h5 {
   color: white; font-size: 13px; font-weight: 700; margin-bottom: 18px;
-  letter-spacing: 1.5px; text-transform: uppercase;
-}
-.footer a { display: block; font-size: 14px; color: rgba(255,255,255,0.68); padding: 5px 0; transition: var(--transition); }
-.footer a:hover { color: white; }
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.12);
-  padding-top: 22px; display: flex; justify-content: space-between;
-  font-size: 13px; flex-wrap: wrap; gap: 12px;
-}
-
-.modal-overlay {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.58);
-  z-index: 3000; display: flex; align-items: center; justify-content: center;
-  opacity: 0; pointer-events: none; transition: opacity 0.3s; padding: 20px;
-}
-.modal-overlay.open { opacity: 1; pointer-events: auto; }
-.modal-box {
-  background: white; border-radius: var(--radius-xl); padding: 36px;
-  max-width: 560px; width: 100%; max-height: 90vh; overflow-y: auto;
-  position: relative; box-shadow: 0 20px 60px rgba(0,0,0,0.22);
-}
-.modal-close {
-  position: absolute; top: 16px; right: 16px;
-  width: 36px; height: 36px; border-radius: 50%;
-  background: var(--sand-100); display: flex; align-items: center; justify-content: center;
-  font-size: 18px;
-}
-
-.toast-container {
-  position: fixed; bottom: 24px; left: 24px; z-index: 5000;
-  display: flex; flex-direction: column; gap: 8px;
-}
-.toast {
-  background: var(--green-950); color: white; padding: 14px 22px;
-  border-radius: var(--radius-md); font-size: 14px; font-weight: 500;
-  box-shadow: var(--shadow-lg); max-width: 360px;
-}
-.toast.error { background: #C62828; }
-.toast.success { background: var(--green-800); }
-
-.mobile-menu {
-  position: fixed; inset: 0; z-index: 999; background: var(--sand-50);
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 22px; transform: translateY(-100%); transition: transform 0.35s ease;
-}
-.mobile-menu.open { transform: translateY(0); }
-.mobile-menu a { font-size: 20px; font-weight: 700; color: var(--green-950); font-family: var(--font-display); }
-
-@media (max-width: 1024px) {
-  .hero-grid, .about-grid, .tarjeta-layout, .contact-grid, .rv-banner { grid-template-columns: 1fr; }
-  .pillars-grid, .ecosystem-grid { grid-template-columns: repeat(2,1fr); }
-  .tv-steps-grid, .levels-strip { grid-template-columns: repeat(2,1fr); }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 768px) {
-  .nav-links { display: none; }
-  .nav-toggle { display: flex; }
-  .pillars-grid, .ecosystem-grid, .tv-steps-grid, .levels-strip, .footer-grid, .form-row { grid-template-columns: 1fr; }
-  .hero-floating { display: none; }
-  .timeline-item { grid-template-columns: 1fr; gap: 6px; }
-}
-</style>
-
-<style id="rove-redesign-2026">
-:root{--green-950:#10271e;--green-900:#17382a;--green-800:#24563e;--green-700:#347454;--green-600:#4b8966;--sand-50:#f7f5ef;--sand-100:#efede4;--sand-200:#ded8c8;--copper:#c18b58;--text-primary:#202821;--text-secondary:#626b60;--border:#dfded4;--nav-height:78px;--radius-lg:18px;--radius-xl:26px}
-body{background:#f7f5ef;color:#202821;letter-spacing:-.01em}
-.container{max-width:1240px}
-.navbar{background:rgba(247,245,239,.94);border-bottom:1px solid rgba(16,39,30,.10)}
-.nav-logo{font-size:23px;letter-spacing:-1px}.nav-logo-icon{border-radius:50%;width:42px;height:42px;background:#17382a;font-family:var(--font-display);font-size:24px}
-.nav-links{gap:25px}.nav-links a{font-size:12px;letter-spacing:.045em;text-transform:uppercase;font-weight:700;color:#48564b}.nav-links a.active,.nav-links a:hover{color:#347454}
-.nav-cta{border-radius:999px;padding:12px 19px;background:#17382a;box-shadow:none}
-.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 30%,rgba(193,139,88,.17),transparent 27%),linear-gradient(115deg,#10271e 0%,#17382a 64%,#234b38 100%);padding:86px 0 94px;color:#fff}
-.hero:after{content:"";position:absolute;right:-130px;bottom:-330px;width:620px;height:620px;border:1px solid rgba(255,255,255,.10);border-radius:50%;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02);pointer-events:none}
-.hero-grid{position:relative;z-index:1;gap:70px;align-items:center}.hero-badge{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.17);color:#e8d6bd;border-radius:999px;padding:9px 15px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
-.hero-title{font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-2.8px;color:#fff;max-width:720px}.hero-title em{color:#d5ad7d;font-style:normal}
-.hero-text{font-size:17px;line-height:1.85;color:rgba(255,255,255,.78);max-width:610px;margin:26px 0 32px}
-.btn{border-radius:999px;padding:14px 21px;font-size:12px;letter-spacing:.02em;font-weight:700}.btn-primary{background:#d0a274;color:#17291f;box-shadow:none}.btn-outline{border-color:rgba(255,255,255,.55);color:#fff}.btn-gold{background:#f0e7d8;color:#17382a}
-.hero-visual{max-width:470px;margin-left:auto}.hero-visual-card{border:1px solid rgba(255,255,255,.22);padding:12px;border-radius:24px;background:rgba(255,255,255,.08);box-shadow:0 28px 80px rgba(0,0,0,.25);transform:rotate(1.5deg)}.hero-visual-card .card-img{min-height:420px;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#496c55,#172f24)}.hero-visual-card .card-img img{width:100%;height:420px;object-fit:cover}.hero-visual-card .card-inner{padding:30px;background:linear-gradient(0deg,rgba(10,28,19,.96),rgba(10,28,19,.15));position:absolute;inset:auto 0 0}.hero-visual-card .card-inner h3{font-size:34px;color:#fff}.hero-visual-card .card-inner p{color:rgba(255,255,255,.8)}.hero-founder{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#e2c29d}
-.hero-floating{border-radius:999px;box-shadow:0 12px 35px rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.25);background:#f7f5ef;color:#17382a;font-size:11px;font-weight:700;padding:13px 17px}
-.section{padding:100px 0}.section-label{font-size:10px;letter-spacing:3px}.section-title{letter-spacing:-1.2px}.section-subtitle{line-height:1.85;color:#667166}
-.pillars-strip{background:#142d22;padding:88px 0}.pillars-grid{gap:18px}.pillar-card{border:1px solid rgba(255,255,255,.12);border-radius:18px;background:rgba(255,255,255,.045);padding:30px}.pillar-icon{background:rgba(193,139,88,.17);color:#d9b48a;border-radius:13px}.pillar-card h3{font-size:20px}.pillar-card p{color:rgba(255,255,255,.67);line-height:1.8}
-.rv-banner{border-radius:24px;padding:48px;background:linear-gradient(120deg,#214b36,#10271e);box-shadow:0 24px 60px rgba(16,39,30,.14)}.rv-banner h3{font-size:clamp(28px,3.5vw,40px);line-height:1.12}.rv-banner p{color:rgba(255,255,255,.75);line-height:1.85}.rv-badge-box{border:1px solid rgba(255,255,255,.2);border-radius:18px;background:rgba(255,255,255,.07);padding:30px}.rv-badge-box strong{font-size:52px;color:#e0bb91}
-.home-ecosystem-preview{background:#eeece3}.home-path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}.home-path-card{min-height:300px;border-radius:20px;padding:30px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 10px 35px rgba(16,39,30,.06)}.home-path-card>i{font-size:26px;margin:28px 0 14px}.home-path-card h3{font:700 27px var(--font-display);margin-bottom:10px}.home-path-card p{font-size:14px;line-height:1.8;flex:1}.home-path-card button,.home-founder-note button{background:none;padding:12px 0 0;font-size:12px;font-weight:800;letter-spacing:.04em}.path-index{font-size:9px;letter-spacing:2px;font-weight:800;opacity:.7}.path-green{background:#dce8dc;color:#183a2a}.path-sand{background:#e6d9c6;color:#3d3024}.path-dark{background:#18372a;color:#fff}.path-dark p{color:rgba(255,255,255,.7)}.home-path-card button{color:inherit}.home-founder-note{margin-top:55px;padding:35px 0 0;border-top:1px solid #d2d0c6;max-width:820px}.home-founder-note span{font-size:10px;letter-spacing:3px;color:#47745a;font-weight:800}.home-founder-note p{font:italic 27px/1.5 var(--font-display);color:#183a2a;margin:14px 0}.home-founder-note button{color:#347454}
-.inner-hero{background:linear-gradient(120deg,#e9e8dc,#f7f5ef);padding:78px 0 55px;border-bottom:1px solid #e2e0d6}.inner-hero .section-title{max-width:850px}.about-hero{background:#f0eee6;padding:70px 0}.about-grid{gap:75px}.about-photo-frame{border-radius:22px;overflow:hidden;box-shadow:18px 18px 0 #d9d3c4}.about-quote-box{border-radius:0 0 16px 16px;background:#17382a}.henry-founder-line{font-size:13px;color:#a87545;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:-5px 0 20px}.about-story p{line-height:1.9;color:#535f54}.thought-box{border-left:3px solid #c18b58;background:#ebe8de;border-radius:0 14px 14px 0}
-.eco-card,.rv-story-card,.product-card{border:1px solid #e5e1d7;border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(16,39,30,.055);transition:transform .25s,box-shadow .25s}.eco-card:hover,.rv-story-card:hover,.product-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(16,39,30,.12)}.eco-card-body,.product-card-body{padding:25px}.eco-card-body h4,.product-card-body h4{font-family:var(--font-display);font-size:23px}.eco-tag,.product-badge{border-radius:999px}.tarjeta-layout,.contact-grid{gap:40px}.tv-card,.contact-form-card{border-radius:20px;box-shadow:0 14px 45px rgba(16,39,30,.08)}
-.footer{background:#10271e;padding:70px 0 24px}.footer-grid{gap:40px}.footer-brand p{color:rgba(255,255,255,.62);line-height:1.85}.footer h5{color:#d5ad7d}.footer a{color:rgba(255,255,255,.7)}.footer-bottom{border-color:rgba(255,255,255,.14);color:rgba(255,255,255,.5)}
-button,a{transition:all .22s ease}button:focus-visible,a:focus-visible{outline:3px solid #c18b58;outline-offset:3px}
-@media(max-width:900px){.home-path-grid{grid-template-columns:1fr 1fr}.hero-grid{gap:40px}.hero-visual{margin:20px auto 0}}
-@media(max-width:768px){.hero{padding:65px 0 70px}.hero-title{font-size:clamp(40px,12vw,58px);letter-spacing:-1.8px}.hero-text{font-size:15px}.hero-visual-card .card-img,.hero-visual-card .card-img img{min-height:330px;height:330px}.section{padding:72px 0}.pillars-strip{padding:70px 0}.rv-banner{padding:30px 24px}.home-path-grid{grid-template-columns:1fr}.home-path-card{min-height:250px}.home-founder-note p{font-size:22px}.inner-hero{padding:60px 0 40px}.nav-cta{display:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-
-/* ROVE IDENTITY — narrative layer */
-.rove-meaning{background:#f7f5ef;padding:92px 0}
-.meaning-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:70px;align-items:center}
-.meaning-copy .section-title{max-width:650px}
-.meaning-copy p{max-width:650px;color:#626b60;line-height:1.9;margin:18px 0;font-size:15px}
-.meaning-quote{background:#e8e3d7;border-radius:22px;padding:42px;position:relative;overflow:hidden}
-.meaning-quote:after{content:'“';position:absolute;right:22px;top:-54px;font:190px/1 var(--font-display);color:rgba(23,56,42,.08)}
-.meaning-quote span{font-size:10px;letter-spacing:2.5px;font-weight:800;color:#47745a}
-.meaning-quote p{font:italic 27px/1.55 var(--font-display);color:#183a2a;margin:22px 0;position:relative;z-index:1}
-.meaning-quote small{font-size:11px;color:#697367;letter-spacing:.04em}
-@media(max-width:768px){.meaning-grid{grid-template-columns:1fr;gap:30px}.meaning-quote{padding:30px}.meaning-quote p{font-size:23px}}
-
-
-.podcast-manifesto{display:grid;grid-template-columns:1fr .9fr;gap:52px;margin-top:58px;padding:48px;border-radius:22px;background:#17382a;color:#fff}
-.podcast-manifesto-copy h3{font:700 clamp(28px,3.5vw,42px)/1.15 var(--font-display);max-width:620px;margin:15px 0 20px}
-.podcast-manifesto-copy p{color:rgba(255,255,255,.72);line-height:1.85;margin:12px 0;max-width:620px;font-size:14px}
-.podcast-stages{border-left:1px solid rgba(255,255,255,.18);padding-left:35px}
-.podcast-stages>span{font-size:10px;letter-spacing:2px;color:#d5ad7d;font-weight:800}
-.podcast-stages ol{list-style:none;counter-reset:stage;margin-top:18px}
-.podcast-stages li{counter-increment:stage;position:relative;padding:0 0 17px 42px;display:flex;flex-direction:column;gap:3px}
-.podcast-stages li:before{content:counter(stage,decimal-leading-zero);position:absolute;left:0;top:0;color:#d5ad7d;font-size:11px;font-weight:800;letter-spacing:1px}
-.podcast-stages li b{font:600 18px var(--font-display);color:#fff}
-.podcast-stages li small{font-size:12px;line-height:1.55;color:rgba(255,255,255,.62)}
-@media(max-width:768px){.podcast-manifesto{grid-template-columns:1fr;padding:30px 24px;gap:28px}.podcast-stages{border-left:0;border-top:1px solid rgba(255,255,255,.18);padding:25px 0 0}}
-
-</style>
-
-</head>
-<body>
-
-<!-- ═══════════════════════════════════════════
-     NAVBAR
-     ═══════════════════════════════════════════ -->
-<nav class="navbar" id="navbar">
-  <div class="container">
-    <a href="#home" class="nav-logo" data-page="home" onclick="navigateTo('home')">
-      <div class="nav-logo-icon">R</div>
-      <div>ROVE<span>Project</span></div>
-    </a>
-    <div class="nav-links" id="navLinks">
-      <a href="#home" data-page="home" class="active" onclick="navigateTo('home')">Inicio</a>
-      <a href="#ruta-verde" data-page="ruta-verde" onclick="navigateTo('ruta-verde')">Ruta Verde</a>
-      <a href="#henry" data-page="henry" onclick="navigateTo('henry')">Conoce a Henry</a>
-      <a href="#ecosystem" data-page="ecosystem" onclick="navigateTo('ecosystem')">Ecosistema</a>
-      <a href="#tarjeta-verde" data-page="tarjeta-verde" onclick="navigateTo('tarjeta-verde')">Tarjeta Verde</a>
-      <a href="#store" data-page="store" onclick="navigateTo('store')">Tienda</a>
-      <a href="#contact" data-page="contact" onclick="navigateTo('contact')">Contacto</a>
-    </div>
-    <div class="nav-actions">
-      <button class="nav-cart-btn" onclick="toggleCart()" aria-label="Ver carrito">
-        <i class="fa-solid fa-bag-shopping"></i>
-        <span class="nav-cart-badge cart-count">0</span>
-      </button>
-      <button class="nav-cta" onclick="navigateTo('tarjeta-verde')">
-        <i class="fa-solid fa-id-card"></i> Ser Voluntario
-      </button>
-      <button class="nav-toggle" id="navToggle" onclick="toggleMobileMenu()" aria-label="Menú">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</nav>
-
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#home" onclick="navigateTo('home');closeMobileMenu()">Inicio</a>
-  <a href="#ruta-verde" onclick="navigateTo('ruta-verde');closeMobileMenu()">Ruta Verde</a>
-  <a href="#henry" onclick="navigateTo('henry');closeMobileMenu()">Conoce a Henry</a>
-  <a href="#ecosystem" onclick="navigateTo('ecosystem');closeMobileMenu()">Ecosistema</a>
-  <a href="#tarjeta-verde" onclick="navigateTo('tarjeta-verde');closeMobileMenu()">Tarjeta Verde</a>
-  <a href="#store" onclick="navigateTo('store');closeMobileMenu()">Tienda</a>
-  <a href="#contact" onclick="navigateTo('contact');closeMobileMenu()">Contacto</a>
-</div>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: INICIO
-     ═══════════════════════════════════════════ -->
-<section class="page active" id="page-home">
-  <div class="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div>
-          <div class="hero-badge">
-            <i class="fa-solid fa-compass"></i> El Alto &middot; Bolivia
-          </div>
-          <h1 class="hero-title">
-            RECORRER LA VIDA<br><em>DEJANDO HUELLA.</em>
-          </h1>
-          <p class="hero-text">
-            No se trata solamente de llegar a un destino. Se trata de lo que descubrimos, de las personas que encontramos y de aquello que cambia en nosotros durante el recorrido.
-            <strong>ROVE Project</strong> es una filosofía de vida: explorar para comprender, conectar para construir y actuar para dejar una huella. Impulsado por Henry Contreras Vásquez desde El Alto, Bolivia.
-          </p>
-          <div class="hero-actions">
-            <button class="btn btn-primary" onclick="navigateTo('ruta-verde')">
-              <i class="fa-solid fa-leaf"></i> Conoce nuestros proyectos
-            </button>
-            <button class="btn btn-outline" onclick="navigateTo('henry')">
-              <i class="fa-solid fa-user"></i> Conoce a Henry
-            </button>
-            <button class="btn btn-gold" onclick="navigateTo('tarjeta-verde')">
-              <i class="fa-solid fa-id-card"></i> Sé parte de ROVE
-            </button>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-visual-card">
-            <div class="card-img">
-              <!-- REEMPLAZA src="img/portada-rove.jpg" CON TU FOTO PRINCIPAL -->
-              <img src="img/portada-rove.jpg" alt="Voluntarios y comunidad ROVE Project en acción" onerror="this.style.display='none'">
-              <div class="card-inner">
-                <span class="hero-founder">Una iniciativa impulsada por</span>
-                <h3>Henry Contreras</h3>
-                <p>Una filosofía que se convierte en acción, encuentro y comunidad.</p>
-              </div>
-            </div>
-          </div>
-          <div class="hero-floating fl1">
-            <div class="fl-dot green"></div>
-            <span>+8 años junto a Ruta Verde</span>
-          </div>
-          <div class="hero-floating fl2">
-            <div class="fl-dot copper"></div>
-            <span>Tarjeta Verde &middot; Voluntariado activo</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- IDENTIDAD ROVE: 3 PILARES -->
-  <div class="pillars-strip">
-    <div class="container">
-      <div style="max-width:680px; margin-bottom:40px;">
-        <div class="section-label" style="color:var(--sand-200);">Identidad ROVE</div>
-        <h2 class="section-title" style="color:white;">Una forma de mirar el mundo y recorrer la vida</h2>
-      </div>
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fa-solid fa-route"></i></div>
-          <h3>Explorar para transformar</h3>
-          <p>Recorrer nuevos caminos con mirada abierta para detectar necesidades reales y convertirlas en soluciones colectivas.</p>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fa-solid fa-people-group"></i></div>
-          <h3>Cada camino construye comunidad</h3>
-          <p>Las historias nos recuerdan que no caminamos solos. ROVE conecta personas, talentos e ideas para crear experiencias compartidas y comunidad.</p>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fa-solid fa-seedling"></i></div>
-          <h3>Pequeñas acciones, grandes cambios</h3>
-          <p>Una conversación, una decisión, una acción solidaria o un recuerdo pueden cambiar algo. La huella está en aquello que dejamos en los demás.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- EL SIGNIFICADO DE LA HUELLA -->
-  <section class="section rove-meaning">
-    <div class="container meaning-grid">
-      <div class="meaning-copy">
-        <div class="section-label">El sentido de ROVE</div>
-        <h2 class="section-title">La huella no es lo que dejamos atrás. Es lo que permanece.</h2>
-        <p>Una historia que nos hace pensar. Una persona que nos inspira. Un lugar que aprendemos a cuidar. Una experiencia que nos transforma. Para ROVE, dejar huella significa vivir con curiosidad, sensibilidad y propósito.</p>
-        <p>Por eso recorremos distintos caminos: escuchamos historias, impulsamos iniciativas, compartimos cultura, descubrimos lugares y abrimos espacios para que más personas puedan aportar.</p>
-      </div>
-      <div class="meaning-quote">
-        <span>UNA IDEA QUE NOS MUEVE</span>
-        <p>“No importa solamente cuánto camino recorremos, sino qué dejamos en las personas y en los lugares que encontramos.”</p>
-        <small>ROVE Project · Recorrer la vida dejando huella</small>
-      </div>
-    </div>
-  </section>
-
-  <!-- VISTA RÁPIDA: RUTA VERDE + TARJETA VERDE -->
-  <div class="section">
-    <div class="container">
-      <div class="rv-banner">
-        <div>
-          <span class="rv-motto">Cambiemos el futuro</span>
-          <h3>Ruta Verde: el corazón social y ambiental</h3>
-          <p>Desde hace más de ocho años en El Alto y otras regiones de Bolivia, impulsamos acciones concretas junto a vecinos, jóvenes y familias: protección animal, educación ambiental, Ecopapelito, robótica educativa y jornadas solidarias.</p>
-          <div style="margin-top:24px; display:flex; flex-wrap:wrap; gap:12px;">
-            <button class="btn btn-gold" onclick="navigateTo('ruta-verde')">Ver historias de Ruta Verde</button>
-            <button class="btn btn-outline" style="border-color:white; color:white;" onclick="navigateTo('tarjeta-verde')">Activar mi Tarjeta Verde</button>
-          </div>
-        </div>
-        <div class="rv-badge-box">
-          <strong>+8 años</strong>
-          <span>de trabajo ciudadano y ambiental en El Alto y Bolivia</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <section class="section home-ecosystem-preview">
-    <div class="container">
-      <div class="section-label">Una filosofía en movimiento</div>
-      <h2 class="section-title">Una misma filosofía. Muchos caminos.</h2>
-      <p class="section-subtitle">ROVE no es una sola actividad: es una manera de conectar lo que nos apasiona con aquello que puede aportar a los demás. Cada iniciativa expresa la misma idea desde un camino diferente.</p>
-      <div class="home-path-grid">
-        <article class="home-path-card path-green">
-          <span class="path-index">01 / COMUNIDAD</span><i class="fa-solid fa-seedling"></i>
-          <h3>Ruta Verde</h3><p>Acción social y ambiental. Voluntariado que convierte la preocupación en compromiso.</p>
-          <button onclick="navigateTo('ruta-verde')">Conocer Ruta Verde <i class="fa-solid fa-arrow-right"></i></button>
-        </article>
-        <article class="home-path-card path-sand">
-          <span class="path-index">02 / DESCUBRIMIENTO</span><i class="fa-solid fa-mountain-sun"></i>
-          <h3>Plan Huellas</h3><p>Ecoturismo y viajes con sentido: conocer destinos, valorar culturas y cuidar nuestro entorno.</p>
-          <button onclick="navigateTo('ecosystem')">Explorar experiencias <i class="fa-solid fa-arrow-right"></i></button>
-        </article>
-        <article class="home-path-card path-dark">
-          <span class="path-index">03 / CONVERSACIÓN</span><i class="fa-solid fa-microphone-lines"></i>
-          <h3>ROVE Podcast</h3><p>Un recorrido por historias de vida: conversaciones que conectan experiencias personales con preguntas y temas universales.</p>
-          <button onclick="navigateTo('ecosystem')">Conocer el podcast <i class="fa-solid fa-arrow-right"></i></button>
-        </article>
-      </div>
-      <div class="home-founder-note"><span>LA MIRADA ROVE</span><p>“No venimos a mirar la vida desde afuera. Venimos a recorrerla, escucharla y descubrir qué huella podemos dejar.”</p><button onclick="navigateTo('henry')">Conoce la historia de Henry Contreras <i class="fa-solid fa-arrow-right"></i></button></div>
-    </div>
-  </section>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: RUTA VERDE — ACCIONES QUE DEJAN HUELLA
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-ruta-verde">
-  <div class="inner-hero">
-    <div class="container">
-      <div class="section-label">Cambiemos el futuro</div>
-      <h2 class="section-title">Ruta Verde: Acciones que dejan huella</h2>
-      <p class="section-subtitle">Más de ocho años demostrando en El Alto y Bolivia que la transformación social y ambiental nace de historias reales, solidaridad y participación ciudadana.</p>
-    </div>
-  </div>
-  <div class="section" style="padding-top:16px">
-    <div class="container">
-      <div class="rv-stories-grid" id="rutaVerdeGrid"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: CONOCE A HENRY
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-henry">
-  <div class="about-hero">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-img-wrap">
-          <div class="about-photo-frame">
-            <!-- REEMPLAZA src="img/henry-contreras.jpg" CON LA FOTO PROFESIONAL DE HENRY -->
-            <img src="img/henry-contreras.jpg" alt="Henry Contreras Vásquez" onerror="this.style.display='none'">
-            <div style="text-align:center; padding:24px;">
-              <i class="fa-solid fa-user" style="font-size:96px; opacity:0.35; margin-bottom:12px;"></i>
-              <p style="font-size:13px; opacity:0.75;">Foto: img/henry-contreras.jpg</p>
-            </div>
-          </div>
-          <div class="about-quote-box">
-            <p>"Una persona puede desarrollar diferentes talentos y ponerlos al servicio de su comunidad para abrir oportunidades reales."</p>
-            <span>— Henry Contreras Vásquez</span>
-          </div>
-        </div>
-
-        <div>
-          <div class="section-label">El origen de ROVE</div>
-          <h2 class="section-title">Henry Contreras Vásquez</h2>
-          <p class="henry-founder-line">Fundador e impulsor de ROVE Project</p>
-          <div class="henry-roles">
-            <span class="henry-role-tag">Periodista</span>
-            <span class="henry-role-tag">Activista medioambiental</span>
-            <span class="henry-role-tag">Músico</span>
-            <span class="henry-role-tag">Emprendedor</span>
-            <span class="henry-role-tag">Gestor de proyectos sociales</span>
-            <span class="henry-role-tag">Comunicador y creador</span>
-            <span class="henry-role-tag">Ciudadano comprometido</span>
-          </div>
-
-          <div class="about-story">
-            <p>Henry Contreras Vásquez es el fundador e impulsor de <strong>ROVE Project</strong>. Periodista, activista medioambiental, músico y emprendedor, ha recorrido distintos espacios de comunicación, cultura y trabajo comunitario. Su historia tiene una raíz profunda en <strong>El Alto y Bolivia</strong>.</p>
-            <p>ROVE nace de esa manera de mirar la vida: con curiosidad por las personas, interés por sus historias y la convicción de que cada experiencia puede convertirse en una oportunidad para aprender, conectar y transformar.</p>
-            <p>Desde Ruta Verde y las iniciativas culturales hasta la comunicación y el emprendimiento, Henry busca tender puentes entre personas e ideas. No se trata de hacer todo de una sola manera, sino de encontrar en cada camino una forma de aportar.</p>
-          </div>
-
-          <div class="thought-box">
-            <h4>Pensamiento y visión ciudadana</h4>
-            <p>Creo que una vida cobra sentido también por las historias que escuchamos, las personas que acompañamos y las oportunidades que ayudamos a abrir. ROVE es una invitación a no pasar por el mundo como espectadores: mirar con atención, involucrarnos y dejar algo bueno en el camino.</p>
-          </div>
-
-          <div class="henry-socials">
-            <a href="https://wa.me/59172516464" target="_blank" class="henry-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-            <a href="#contact" onclick="navigateTo('contact')" class="henry-social-btn"><i class="fa-brands fa-instagram"></i> Instagram</a>
-            <a href="#contact" onclick="navigateTo('contact')" class="henry-social-btn"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
-            <a href="#contact" onclick="navigateTo('contact')" class="henry-social-btn"><i class="fa-brands fa-youtube"></i> YouTube</a>
-            <a href="#contact" onclick="navigateTo('contact')" class="henry-social-btn"><i class="fa-brands fa-tiktok"></i> TikTok</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline">
-        <div class="section-label">Trayectoria</div>
-        <h3 class="section-title" style="margin-bottom:28px;">Caminos que construyeron ROVE</h3>
-        <div class="timeline-item">
-          <div class="timeline-year">Más de 8 años</div>
-          <div class="timeline-content">
-            <h4>Ruta Verde en El Alto y Bolivia</h4>
-            <p>Consolidación de jornadas ambientales, protección responsable de animales, educación ecológica, Ecopapelito y campañas solidarias junto a voluntarios y unidades educativas.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">Cultura</div>
-          <div class="timeline-content">
-            <h4>Huellas Music y expresión juvenil</h4>
-            <p>Articulación de música, talento joven y mensajes con sentido social para fortalecer la identidad y la participación ciudadana.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">Comunicación</div>
-          <div class="timeline-content">
-            <h4>Periodismo, contenidos y gestión institucional</h4>
-            <p>Producción de espacios de diálogo, difusión de iniciativas ciudadanas y fortalecimiento de redes colaborativas.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">Hoy</div>
-          <div class="timeline-content">
-            <h4>ROVE Project y Tarjeta Verde</h4>
-            <p>Plataforma integral que une proyectos sociales, cultura, tienda con propósito y el sistema de vinculación de voluntarios a través de la Tarjeta Verde.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: ECOSISTEMA
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-ecosystem">
-  <div class="inner-hero">
-    <div class="container">
-      <div class="section-label">Ecosistema ROVE</div>
-      <h2 class="section-title">Cada iniciativa es una manera de vivir la filosofía ROVE</h2>
-      <p class="section-subtitle">Los proyectos no son piezas aisladas ni una lista de actividades. Son expresiones distintas de una misma mirada: descubrir, conectar, crear y dejar huella.</p>
-    </div>
-  </div>
-  <div class="section" style="padding-top:16px">
-    <div class="container">
-      <div class="ecosystem-grid">
-        <div class="eco-card">
-          <div class="eco-card-img rove"><i class="fa-solid fa-compass"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">La filosofía que nos une</span>
-            <h4>ROVE Project</h4>
-            <p>La filosofía que da sentido al conjunto: recorrer la vida con curiosidad, conectar historias y convertir las experiencias en acciones que dejan algo bueno.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img ruta"><i class="fa-solid fa-leaf"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Social y Ambiental</span>
-            <h4>Ruta Verde</h4>
-            <p>Más de ocho años de acción ciudadana en El Alto y Bolivia bajo el lema "Cambiemos el futuro".</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img huellas"><i class="fa-solid fa-music"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Arte y Cultura</span>
-            <h4>Huellas Music</h4>
-            <p>Iniciativa cultural que impulsa el talento musical y la sensibilidad social en las nuevas generaciones.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img podcast"><i class="fa-solid fa-podcast"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Comunicación</span>
-            <h4>ROVE Podcast</h4>
-            <p>42 minutos para recorrer una vida y descubrir qué huella deja. Una historia personal que nos ayuda a conversar sobre temas universales, a partir de recuerdos, objetos y experiencias.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img huellas"><i class="fa-solid fa-route"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Turismo responsable</span>
-            <h4>Plan Huellas</h4>
-            <p>Experiencias y rutas de ecoturismo para descubrir destinos, acercarnos a las comunidades y viajar con respeto por la naturaleza.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img emp"><i class="fa-solid fa-ticket"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Experiencias y beneficios</span>
-            <h4>ROVE Experiencias</h4>
-            <p>Encuentros, actividades, productos y beneficios vinculados a una forma de consumo más consciente y a iniciativas con propósito.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img conf"><i class="fa-solid fa-robot"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Educación e Innovación</span>
-            <h4>Talleres, Robótica y Escuelas</h4>
-            <p>Formación práctica en unidades educativas sobre conciencia ambiental, reciclaje creativo y tecnología.</p>
-          </div>
-        </div>
-        <div class="eco-card">
-          <div class="eco-card-img emp"><i class="fa-solid fa-store"></i></div>
-          <div class="eco-card-body">
-            <span class="eco-tag">Economía con Propósito</span>
-            <h4>Emprendimiento y ROVE Store</h4>
-            <p>Productos con identidad y alianzas con emprendedores locales para sostener iniciativas comunitarias.</p>
-          </div>
-        </div>
-      </div>
-      <div class="podcast-manifesto">
-        <div class="podcast-manifesto-copy">
-          <div class="section-label">Una forma distinta de contar</div>
-          <h3>No venimos a entrevistar personas. Venimos a recorrer historias.</h3>
-          <p>En ROVE Podcast, una fotografía, una canción, un objeto o un recuerdo pueden abrir la puerta a una vida entera. La conversación parte de lo íntimo y encuentra conexiones con aquello que todos compartimos.</p>
-          <p>Cada episodio busca algo más que respuestas: descubrir el camino de una persona y reconocer aquello que permanece cuando termina el recorrido.</p>
-        </div>
-        <div class="podcast-stages">
-          <span>EL RECORRIDO DE UNA HISTORIA</span>
-          <ol>
-            <li><b>El disparo</b><small>Una imagen, un objeto o una pregunta que abre la historia.</small></li>
-            <li><b>El recorrido</b><small>Los lugares, decisiones y momentos que marcaron el camino.</small></li>
-            <li><b>La conversación</b><small>La experiencia personal conectada con temas universales.</small></li>
-            <li><b>La Huella</b><small>El recuerdo, aprendizaje u objeto que permanece.</small></li>
-            <li><b>El espejo</b><small>Lo que esa historia despierta en quienes la escuchan.</small></li>
-            <li><b>La última pregunta</b><small>Una invitación a seguir pensando después del encuentro.</small></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: TARJETA VERDE (RECLUTAMIENTO DE VOLUNTARIOS)
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-tarjeta-verde">
-  <div class="inner-hero">
-    <div class="container">
-      <div class="section-label">Reclutamiento de Voluntarios</div>
-      <h2 class="section-title">Tarjeta Verde: tu credencial para dejar huella</h2>
-      <p class="section-subtitle">La Tarjeta Verde es el puente oficial para sumarte como voluntario a ROVE Project y Ruta Verde, registrar tu participación en campo y crecer dentro de la comunidad.</p>
-    </div>
-  </div>
-  <div class="section" style="padding-top:16px">
-    <div class="container">
-      <div class="tarjeta-layout">
-        <!-- VISTA DE LA TARJETA -->
-        <div>
-          <div class="tarjeta-card-3d" id="tvCardLive">
-            <div>
-              <div style="display:flex; justify-content:space-between; align-items:center;">
-                <div class="tv-chip"></div>
-                <span style="font-size:12px; letter-spacing:2px; opacity:0.8;">VOLUNTARIADO ROVE</span>
-              </div>
-              <div class="tv-name" id="tvDisplayName">Tu Nombre Aquí</div>
-              <div class="tv-id" id="tvDisplayId">CREDENCIAL DE VOLUNTARIO &middot; TARJETA VERDE</div>
-              <div class="tv-level" id="tvDisplayLevel">Nivel 1 &middot; Semilla</div>
-            </div>
-            <div class="tv-bottom">
-              <div>
-                <div class="tv-points" id="tvDisplayPoints">0 <span>pts</span></div>
-                <div style="font-size:12px; opacity:0.8; margin-top:4px;" id="tvDisplayArea">Lista para activar tu primera jornada</div>
-              </div>
-              <div class="tv-qr"><i class="fa-solid fa-qrcode"></i></div>
-            </div>
-          </div>
-
-          <div id="tvActiveControls" style="display:none; margin-top:16px; justify-content:space-between; align-items:center; background:white; padding:14px 18px; border-radius:var(--radius-md); border:1px solid var(--border);">
-            <span style="font-size:13px; color:var(--green-800); font-weight:600;"><i class="fa-solid fa-circle-check"></i> Credencial activa en este navegador</span>
-            <button class="btn btn-outline" style="padding:7px 14px; font-size:12px;" onclick="resetTV()">Cambiar datos</button>
-          </div>
-        </div>
-
-        <!-- FORMULARIO DE RECLUTAMIENTO DE VOLUNTARIOS -->
-        <div class="tv-recruit-box">
-          <h3>Solicita tu Tarjeta Verde y únete</h3>
-          <p>Completa tu registro como voluntario. Generaremos tu credencial digital y nos comunicaremos contigo por WhatsApp para integrarte a las próximas jornadas.</p>
-          <form onsubmit="handleVolunteerTV(event)">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="tv-fullname">Nombre y apellido *</label>
-                <input type="text" id="tv-fullname" required placeholder="Ej. Camila Mamani">
-              </div>
-              <div class="form-group">
-                <label for="tv-whatsapp">WhatsApp / Celular *</label>
-                <input type="tel" id="tv-whatsapp" required placeholder="Ej. 7XXXXXXX">
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="tv-city">Ciudad / Zona *</label>
-                <input type="text" id="tv-city" required placeholder="Ej. El Alto / La Paz">
-              </div>
-              <div class="form-group">
-                <label for="tv-age">Edad</label>
-                <input type="number" id="tv-age" min="14" max="90" placeholder="Ej. 22">
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="tv-area">¿En qué iniciativa quieres participar? *</label>
-              <select id="tv-area" required>
-                <option value="Campañas ambientales y espacios comunitarios">Campañas ambientales y espacios comunitarios</option>
-                <option value="Protección y cuidado responsable de animales">Protección y cuidado responsable de animales</option>
-                <option value="Educación ambiental y Ecopapelito">Educación ambiental y Ecopapelito</option>
-                <option value="Robótica y educación en unidades educativas">Robótica y educación en unidades educativas</option>
-                <option value="Actividades solidarias con adultos mayores e invierno">Actividades solidarias con adultos mayores e invierno</option>
-                <option value="Huellas Music, arte y comunicación">Huellas Music, arte y comunicación</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="tv-motivation">¿Cómo te gustaría aportar?</label>
-              <textarea id="tv-motivation" rows="2" placeholder="Cuéntanos tu disponibilidad o habilidades..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
-              <i class="fa-solid fa-id-card"></i> Generar mi Tarjeta Verde y postular
-            </button>
-          </form>
-        </div>
-      </div>
-
-      <!-- CÓMO FUNCIONA EL RECLUTAMIENTO -->
-      <div class="tv-steps-grid">
-        <div class="tv-step-card">
-          <div class="tv-step-num">1</div>
-          <h4>Regístrate en línea</h4>
-          <p>Elige el área social, ambiental o educativa donde quieres aportar y activa tu credencial.</p>
-        </div>
-        <div class="tv-step-card">
-          <div class="tv-step-num">2</div>
-          <h4>Únete al grupo activo</h4>
-          <p>Te contactamos por WhatsApp con el cronograma de convocatorias en El Alto y tu zona.</p>
-        </div>
-        <div class="tv-step-card">
-          <div class="tv-step-num">3</div>
-          <h4>Valida tu participación</h4>
-          <p>En cada jornada presencial registras tu asistencia con tu Tarjeta Verde y sumas puntos.</p>
-        </div>
-        <div class="tv-step-card">
-          <div class="tv-step-num">4</div>
-          <h4>Crece y canjea</h4>
-          <p>Sube de nivel, obtén certificados de voluntariado y accede a beneficios en ROVE Store.</p>
-        </div>
-      </div>
-
-      <!-- NIVELES Y RECOMPENSAS -->
-      <div style="margin-top:64px;">
-        <h3 style="font-family: var(--font-display); font-size: 26px; color:var(--green-950);">Niveles de participación</h3>
-        <div class="levels-strip">
-          <div class="level-card active">
-            <div class="level-icon"><i class="fa-solid fa-seedling"></i></div>
-            <h5>Semilla</h5>
-            <p>Inicio &middot; Primeras jornadas</p>
-          </div>
-          <div class="level-card">
-            <div class="level-icon"><i class="fa-solid fa-tree"></i></div>
-            <h5>Raíz</h5>
-            <p>Voluntario constante</p>
-          </div>
-          <div class="level-card">
-            <div class="level-icon"><i class="fa-solid fa-leaf"></i></div>
-            <h5>Bosque</h5>
-            <p>Coordinación de brigadas</p>
-          </div>
-          <div class="level-card">
-            <div class="level-icon"><i class="fa-solid fa-mountain"></i></div>
-            <h5>Montaña</h5>
-            <p>Liderazgo comunitario</p>
-          </div>
-        </div>
-      </div>
-
-      <div style="margin-top:48px;">
-        <h3 style="font-family: var(--font-display); font-size: 26px; color:var(--green-950);">Reconocimientos y beneficios</h3>
-        <div class="rewards-grid">
-          <div class="reward-card">
-            <div class="reward-card-img"><i class="fa-solid fa-certificate"></i></div>
-            <div class="reward-card-body">
-              <h5>Certificación de horas sociales</h5>
-              <div class="reward-cost">Para voluntarios activos</div>
-            </div>
-          </div>
-          <div class="reward-card">
-            <div class="reward-card-img"><i class="fa-solid fa-shirt"></i></div>
-            <div class="reward-card-body">
-              <h5>Indumentaria oficial ROVE</h5>
-              <div class="reward-cost">Canje por participación</div>
-            </div>
-          </div>
-          <div class="reward-card">
-            <div class="reward-card-img"><i class="fa-solid fa-tree"></i></div>
-            <div class="reward-card-body">
-              <h5>Árbol registrado a tu nombre</h5>
-              <div class="reward-cost">Jornadas Ruta Verde</div>
-            </div>
-          </div>
-          <div class="reward-card">
-            <div class="reward-card-img"><i class="fa-solid fa-ticket"></i></div>
-            <div class="reward-card-body">
-              <h5>Acceso preferente a talleres y música</h5>
-              <div class="reward-cost">Eventos Huellas Music</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: TIENDA (ROVE STORE)
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-store">
-  <div class="inner-hero">
-    <div class="container">
-      <div class="section-label">ROVE Store</div>
-      <h2 class="section-title">Productos con propósito</h2>
-      <p class="section-subtitle">Cada prenda, accesorio o kit solidario respalda las acciones ambientales, educativas y comunitarias de ROVE Project y Ruta Verde.</p>
-    </div>
-  </div>
-  <div class="section" style="padding-top:16px">
-    <div class="container">
-      <div class="store-toolbar">
-        <div class="store-categories">
-          <button class="store-cat active" onclick="filterStore('all', this)">Todos</button>
-          <button class="store-cat" onclick="filterStore('ropa', this)">Ropa</button>
-          <button class="store-cat" onclick="filterStore('accesorios', this)">Accesorios</button>
-          <button class="store-cat" onclick="filterStore('merch', this)">Merchandising</button>
-          <button class="store-cat" onclick="filterStore('solidario', this)">Productos solidarios</button>
-        </div>
-        <button class="btn btn-outline" style="padding:10px 20px; font-size:14px;" onclick="toggleCart()">
-          <i class="fa-solid fa-bag-shopping"></i> Carrito (<span id="cartCountTop">0</span>)
-        </button>
-      </div>
-      <div class="store-grid" id="storeGrid"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     PAGE: CONTACTO
-     ═══════════════════════════════════════════ -->
-<section class="page" id="page-contact">
-  <div class="inner-hero">
-    <div class="container">
-      <div class="section-label">Contacto</div>
-      <h2 class="section-title">Construyamos juntos</h2>
-      <p class="section-subtitle">¿Quieres sumarte como voluntario, proponer una alianza con tu unidad educativa o apoyar una campaña? Escríbenos.</p>
-    </div>
-  </div>
-  <div class="section" style="padding-top:16px">
-    <div class="container">
-      <div class="contact-grid">
-        <div class="contact-form-card">
-          <h3 style="font-family: var(--font-display); font-size:24px; margin-bottom:8px;">Envíanos un mensaje directo</h3>
-          <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 14.5px;">Te responderemos por WhatsApp o correo electrónico a la brevedad.</p>
-          <form onsubmit="handleContactWhatsApp(event)">
-            <div class="form-group">
-              <label for="c-name">Nombre</label>
-              <input type="text" id="c-name" required placeholder="Tu nombre">
-            </div>
-            <div class="form-group">
-              <label for="c-topic">Motivo de contacto</label>
-              <select id="c-topic">
-                <option>Quiero ser voluntario (Tarjeta Verde)</option>
-                <option>Alianza con unidad educativa / institución</option>
-                <option>Consulta sobre ROVE Store</option>
-                <option>Prensa, podcast o conferencias</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="c-msg">Mensaje</label>
-              <textarea id="c-msg" rows="3" required placeholder="Cuéntanos cómo podemos colaborar..."></textarea>
-            </div>
-            <button type="submit" class="btn-whatsapp" style="width:100%; justify-content:center;">
-              <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
-            </button>
-          </form>
-        </div>
-
-        <div class="contact-info-list">
-          <div class="contact-info-item">
-            <div class="cii-icon"><i class="fa-brands fa-whatsapp"></i></div>
-            <div>
-              <h5>WhatsApp Oficial</h5>
-              <p>+591 72516464</p>
-              <a href="https://wa.me/59172516464" target="_blank" class="btn-whatsapp" style="margin-top:10px;">
-                <i class="fa-brands fa-whatsapp"></i> Abrir chat directo
-              </a>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="cii-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div>
-              <h5>Correo electrónico</h5>
-              <p>contacto@roveproject.org</p>
-            </div>
-          </div>
-          <div class="contact-info-item">
-            <div class="cii-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div>
-              <h5>Territorio de acción</h5>
-              <p>El Alto y Bolivia</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════
-     CART PANEL
-     ═══════════════════════════════════════════ -->
-<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
-<div class="cart-panel" id="cartPanel">
-  <div class="cart-header">
-    <h3 style="font-family: var(--font-display); font-size: 20px;">Tu carrito</h3>
-    <button onclick="toggleCart()" style="background:none; font-size:20px; color:var(--text-muted);">
-      <i class="fa-solid fa-xmark"></i>
-    </button>
-  </div>
-  <div class="cart-items" id="cartItems"></div>
-  <div class="cart-footer" id="cartFooter" style="display:none;">
-    <div class="cart-total">
-      <span>Total estimado</span>
-      <span id="cartTotal">Bs 0</span>
-    </div>
-    <button class="btn-whatsapp" style="width:100%; justify-content:center;" onclick="checkoutWhatsApp()">
-      <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
-    </button>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════
-     MODAL & TOAST
-     ═══════════════════════════════════════════ -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
-  <div class="modal-box" onclick="event.stopPropagation()">
-    <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
-    <div id="modalContent"></div>
-  </div>
-</div>
-<div class="toast-container" id="toastContainer"></div>
-
-<!-- ═══════════════════════════════════════════
-     FOOTER
-     ═══════════════════════════════════════════ -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="nav-logo">
-          <div class="nav-logo-icon">R</div>
-          <div>ROVE<span>Project</span></div>
-        </div>
-        <p>Una filosofía de vida: explorar para comprender, conectar para construir y actuar para dejar huella. Impulsada por Henry Contreras Vásquez desde El Alto, Bolivia.</p>
-      </div>
-      <div>
-        <h5>Navegación</h5>
-        <a href="#home" onclick="navigateTo('home')">Inicio</a>
-        <a href="#ruta-verde" onclick="navigateTo('ruta-verde')">Ruta Verde</a>
-        <a href="#henry" onclick="navigateTo('henry')">Conoce a Henry</a>
-        <a href="#ecosystem" onclick="navigateTo('ecosystem')">Ecosistema</a>
-      </div>
-      <div>
-        <h5>Participa</h5>
-        <a href="#tarjeta-verde" onclick="navigateTo('tarjeta-verde')">Tarjeta Verde (Voluntariado)</a>
-        <a href="#store" onclick="navigateTo('store')">ROVE Store</a>
-        <a href="#contact" onclick="navigateTo('contact')">Contacto</a>
-      </div>
-      <div>
-        <h5>Contacto Directo</h5>
-        <a href="https://wa.me/59172516464" target="_blank">WhatsApp: +591 72516464</a>
-        <a href="mailto:contacto@roveproject.org">contacto@roveproject.org</a>
-        <a href="#contact" onclick="navigateTo('contact')">El Alto &middot; Bolivia</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 ROVE Project — Henry Contreras Vásquez.</span>
-      <span>Ruta Verde: Cambiemos el futuro.</span>
-    </div>
-  </div>
-</footer>
-
-<a href="https://wa.me/59172516464" target="_blank" class="whatsapp-float" aria-label="Chatear por WhatsApp">
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
-
-<!-- ═══════════════════════════════════════════
-     JAVASCRIPT
-     ═══════════════════════════════════════════ -->
-<script>
-const WHATSAPP_NUMBER = '59172516464';
-
-/* ── Router ── */
-const pages = document.querySelectorAll('.page');
-const navLinksAll = document.querySelectorAll('[data-page]');
-
-function navigateTo(pageName) {
-  pages.forEach(p => p.classList.remove('active'));
-  const target = document.getElementById('page-' + pageName);
-  if (target) target.classList.add('active');
-
-  navLinksAll.forEach(a => {
-    a.classList.toggle('active', a.dataset.page === pageName);
-  });
-
-  window.location.hash = pageName;
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-function handleHash() {
-  let hash = window.location.hash.replace('#', '');
-  if (!hash || !document.getElementById('page-' + hash)) hash = 'home';
-  navigateTo(hash);
-}
-
-window.addEventListener('hashchange', handleHash);
-window.addEventListener('DOMContentLoaded', () => {
-  handleHash();
-  renderRutaVerde();
-  initStore();
-  initTV();
-});
-
-window.addEventListener('scroll', () => {
-  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 10);
-});
-
-function toggleMobileMenu() {
-  document.getElementById('mobileMenu').classList.toggle('open');
-  document.getElementById('navToggle').classList.toggle('active');
-}
-function closeMobileMenu() {
-  document.getElementById('mobileMenu').classList.remove('open');
-  document.getElementById('navToggle').classList.remove('active');
-}
-
-/* ── RUTA VERDE: ACCIONES QUE DEJAN HUELLA ── */
-const rutaVerdeStories = [
-  {
-    id: 'animales',
-    cat: 'Protección Animal',
-    title: 'Cuidado responsable y rescate solidario',
-    place: 'Distritos de El Alto',
-    img: 'img/rv-animales.jpg',
-    icon: 'fa-solid fa-paw',
-    story: 'Jornadas de atención, alimentación y sensibilización barrial para promover la tenencia responsable y proteger a animales en situación de calle.',
-    objective: 'Fomentar el respeto y cuidado digno de los animales en barrios y ferias.',
-    results: 'Campañas continuas de esterilización, vacunación, adopción responsable y educación ciudadana.',
-    participants: 'Voluntarios de Ruta Verde, vecinos y médicos veterinarios aliados.'
-  },
-  {
-    id: 'ambiental',
-    cat: 'Campañas Ambientales y Espacios Comunitarios',
-    title: 'Recuperación de áreas verdes y limpieza urbana',
-    place: 'El Alto y regiones de Bolivia',
-    img: 'img/rv-ambiental.jpg',
-    icon: 'fa-solid fa-tree',
-    story: 'Junto a juntas vecinales y jóvenes voluntarios recuperamos plazas, laderas y espacios públicos mediante forestación y limpieza colectiva.',
-    objective: 'Devolver espacios limpios, seguros y arbolados a las familias.',
-    results: 'Intervención sostenida durante más de 8 años en espacios comunitarios y plazas barriales.',
-    participants: 'Jóvenes voluntarios, familias y dirigentes vecinales.'
-  },
-  {
-    id: 'ecopapelito',
-    cat: 'Educación Ambiental',
-    title: 'Ecopapelito: reciclar para educar',
-    place: 'Unidades educativas de El Alto',
-    img: 'img/rv-ecopapelito.jpg',
-    icon: 'fa-solid fa-recycle',
-    story: 'Iniciativa que transforma el acopio de papel en aprendizaje práctico y recursos solidarios dentro de colegios y comunidades.',
-    objective: 'Crear hábitos de separación y aprovechamiento de residuos desde la escuela.',
-    results: 'Participación activa de estudiantes y docentes en campañas de acopio y sensibilización.',
-    participants: 'Estudiantes, maestros y brigadas juveniles de Ruta Verde.'
-  },
-  {
-    id: 'robotica',
-    cat: 'Educación y Tecnología',
-    title: 'Robótica educativa en unidades educativas',
-    place: 'Colegios de El Alto',
-    img: 'img/rv-robotica.jpg',
-    icon: 'fa-solid fa-robot',
-    story: 'Acercamos la ciencia, la lógica y la robótica a niños y adolescentes para despertar vocaciones tecnológicas con enfoque social.',
-    objective: 'Democratizar el acceso a herramientas tecnológicas y creatividad aplicada.',
-    results: 'Talleres participativos y demostraciones estudiantiles con materiales accesibles.',
-    participants: 'Estudiantes, facilitadores voluntarios y docentes.'
-  },
-  {
-    id: 'adultos-mayores',
-    cat: 'Solidaridad Comunitaria',
-    title: 'Acompañamiento a adultos mayores',
-    place: 'El Alto',
-    img: 'img/rv-adultos.jpg',
-    icon: 'fa-solid fa-hand-holding-heart',
-    story: 'Encuentros humanos de escucha, entrega de víveres, abrigo y actividades recreativas para acompañar a nuestros adultos mayores.',
-    objective: 'Brindar compañía, respeto y apoyo material a personas mayores en situación vulnerable.',
-    results: 'Jornadas solidarias periódicas construidas junto a voluntarios y donantes ciudadanos.',
-    participants: 'Voluntarios de Ruta Verde, jóvenes y familias solidarias.'
-  },
-  {
-    id: 'invierno',
-    cat: 'Campañas de Invierno',
-    title: 'Abrigo solidario frente al frío',
-    place: 'Zonas altas de El Alto y comunidades',
-    img: 'img/rv-invierno.jpg',
-    icon: 'fa-solid fa-snowflake',
-    story: 'Cada invierno movilizamos recolección ciudadana de ropa abrigada, frazadas y apoyo directo para familias y niños en zonas de bajas temperaturas.',
-    objective: 'Mitigar el impacto del frío extremo mediante redes de solidaridad vecinal.',
-    results: 'Entregas directas y transparentes en barrios periurbanos y comunidades.',
-    participants: 'Ciudadanos donantes, voluntarios de logística y líderes locales.'
-  }
-];
-
-function renderRutaVerde() {
-  const grid = document.getElementById('rutaVerdeGrid');
-  if (!grid) return;
-  grid.innerHTML = rutaVerdeStories.map(item => `
-    <article class="rv-card">
-      <div class="rv-card-media">
-        <img src="${item.img}" alt="${item.title}" onerror="this.style.display='none'">
-        <i class="${item.icon} rv-fallback-icon"></i>
-        <span class="rv-card-loc"><i class="fa-solid fa-location-dot"></i> ${item.place}</span>
-      </div>
-      <div class="rv-card-body">
-        <div class="rv-card-cat">${item.cat}</div>
-        <h4>${item.title}</h4>
-        <p class="rv-card-story">${item.story}</p>
-        <div class="rv-meta-box">
-          <div><strong>Objetivo:</strong> ${item.objective}</div>
-          <div><strong>Resultados:</strong> ${item.results}</div>
-          <div><strong>Participantes:</strong> ${item.participants}</div>
-        </div>
-        <div class="rv-card-actions">
-          <button class="btn btn-primary" style="flex:1; justify-content:center; padding:11px 16px; font-size:13.5px;" onclick="joinFromStory('${item.title.replace(/'/g, "\\'")}')">
-            <i class="fa-solid fa-id-card"></i> Sumarme como voluntario
-          </button>
-        </div>
-      </div>
-    </article>
-  `).join('');
-}
-
-function joinFromStory(storyTitle) {
-  navigateTo('tarjeta-verde');
-  const mot = document.getElementById('tv-motivation');
-  if (mot) mot.value = 'Me interesa sumarme a: ' + storyTitle;
-  showToast('Completa tus datos para activar tu Tarjeta Verde y sumarte', 'success');
-}
-
-/* ── TARJETA VERDE (RECLUTAMIENTO) ── */
-let tvVolunteer = JSON.parse(localStorage.getItem('rove_tv_volunteer') || 'null');
-
-function initTV() {
-  if (!tvVolunteer) return;
-  document.getElementById('tvDisplayName').textContent = tvVolunteer.name;
-  document.getElementById('tvDisplayId').textContent = tvVolunteer.id + ' · ' + tvVolunteer.city.toUpperCase();
-  document.getElementById('tvDisplayLevel').textContent = 'Nivel 1 · Semilla (Voluntario Registrado)';
-  document.getElementById('tvDisplayPoints').innerHTML = '10 <span>pts bienvenida</span>';
-  document.getElementById('tvDisplayArea').textContent = 'Área: ' + tvVolunteer.area;
-  document.getElementById('tvActiveControls').style.display = 'flex';
-}
-
-function handleVolunteerTV(e) {
-  e.preventDefault();
-  const name = document.getElementById('tv-fullname').value.trim();
-  const phone = document.getElementById('tv-whatsapp').value.trim();
-  const city = document.getElementById('tv-city').value.trim();
-  const age = document.getElementById('tv-age').value.trim();
-  const area = document.getElementById('tv-area').value;
-  const motivation = document.getElementById('tv-motivation').value.trim();
-
-  const code = 'TV-' + String(Math.floor(10000 + Math.random() * 90000));
-  tvVolunteer = { id: code, name, phone, city, age, area, motivation, date: new Date().toISOString().split('T')[0] };
-  localStorage.setItem('rove_tv_volunteer', JSON.stringify(tvVolunteer));
-  initTV();
-
-  const text = `Hola ROVE Project, quiero activar mi Tarjeta Verde como voluntario:%0A` +
-    `• Código: ${code}%0A` +
-    `• Nombre: ${name}%0A` +
-    `• Ciudad/Zona: ${city}%0A` +
-    (age ? `• Edad: ${age}%0A` : '') +
-    `• Iniciativa: ${area}%0A` +
-    (motivation ? `• Aporte: ${motivation}` : '');
-
-  showToast('¡Tarjeta Verde ' + code + ' generada! Abriendo WhatsApp para confirmar...', 'success');
-  setTimeout(() => {
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
-  }, 600);
-}
-
-function resetTV() {
-  localStorage.removeItem('rove_tv_volunteer');
-  tvVolunteer = null;
-  document.getElementById('tvDisplayName').textContent = 'Tu Nombre Aquí';
-  document.getElementById('tvDisplayId').textContent = 'CREDENCIAL DE VOLUNTARIO · TARJETA VERDE';
-  document.getElementById('tvDisplayLevel').textContent = 'Nivel 1 · Semilla';
-  document.getElementById('tvDisplayPoints').innerHTML = '0 <span>pts</span>';
-  document.getElementById('tvDisplayArea').textContent = 'Lista para activar tu primera jornada';
-  document.getElementById('tvActiveControls').style.display = 'none';
-}
-
-/* ── TIENDA (ROVE STORE) ── */
-let cart = JSON.parse(localStorage.getItem('rove_cart') || '[]');
-
-const products = [
-  { id:1, name:'Polera Oficial ROVE Project', cat:'ropa', price:85, img:'img/prod-polera.jpg', imgClass:'p1', story:'Algodón cómodo de producción local. Cada prenda impulsa nuestras jornadas comunitarias.', badge:'Oficial' },
-  { id:2, name:'Gorra Ruta Verde', cat:'accesorios', price:55, img:'img/prod-gorra.jpg', imgClass:'p2', story:'Identidad ambiental para acompañar cada jornada de forestación y limpieza.', badge:'Ruta Verde' },
-  { id:3, name:'Manilla Huellas Music', cat:'accesorios', price:20, img:'img/prod-manilla.jpg', imgClass:'p3', story:'Accesorio cultural vinculado a los encuentros juveniles de Huellas Music.', badge:'Cultura' },
-  { id:4, name:'Chamarra Brigada ROVE', cat:'ropa', price:180, img:'img/prod-chamarra.jpg', imgClass:'p4', story:'Abrigo resistente pensado para el clima de El Alto y actividades de campo.', badge:null },
-  { id:5, name:'Aporte Solidario Ruta Verde', cat:'solidario', price:35, img:'img/prod-solidario.jpg', imgClass:'p5', story:'Contribución directa para alimento animal, plantines y materiales educativos.', badge:'Impacto' },
-  { id:6, name:'Taza Ecopapelito / ROVE', cat:'merch', price:40, img:'img/prod-taza.jpg', imgClass:'p6', story:'Diseño conmemorativo hecho junto a emprendedores locales aliados.', badge:null },
-];
-
-function filterStore(cat, btn) {
-  document.querySelectorAll('.store-cat').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  renderStore(cat);
-}
-
-function renderStore(cat = 'all') {
-  const grid = document.getElementById('storeGrid');
-  if (!grid) return;
-  const filtered = cat === 'all' ? products : products.filter(p => p.cat === cat);
-  grid.innerHTML = filtered.map(p => `
-    <div class="product-card">
-      <div class="product-card-img ${p.imgClass}">
-        <img src="${p.img}" alt="${p.name}" onerror="this.style.display='none'">
-        <i class="fa-solid fa-bag-shopping"></i>
-        ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ''}
-      </div>
-      <div class="product-card-body">
-        <div class="product-cat">${p.cat}</div>
-        <h4>${p.name}</h4>
-        <p class="product-story">${p.story}</p>
-        <div class="product-price">Bs ${p.price.toFixed(2)}</div>
-        <div class="product-actions">
-          <button class="btn btn-primary" style="flex:1; justify-content:center; font-size:13.5px; padding:11px 16px;" onclick="addToCart(${p.id})">
-            <i class="fa-solid fa-cart-plus"></i> Añadir al carrito
-          </button>
-        </div>
-      </div>
-    </div>
-  `).join('');
-}
-
-function initStore() { renderStore(); updateCartCount(); }
-
-function toggleCart() {
-  document.getElementById('cartPanel').classList.toggle('open');
-  document.getElementById('cartOverlay').classList.toggle('open');
-  renderCart();
-}
-
-function addToCart(id) {
-  const existing = cart.find(i => i.id === id);
-  if (existing) existing.qty++;
-  else {
-    const product = products.find(p => p.id === id);
-    if (product) cart.push({ id, name: product.name, price: product.price, imgClass: product.imgClass, qty: 1 });
-  }
-  saveCart();
-  showToast('Producto añadido al carrito', 'success');
-}
-
-function removeFromCart(id) { cart = cart.filter(i => i.id !== id); saveCart(); renderCart(); }
-function updateQty(id, delta) {
-  const item = cart.find(i => i.id === id);
-  if (item) { item.qty += delta; if (item.qty <= 0) removeFromCart(id); }
-  saveCart(); renderCart();
-}
-function saveCart() { localStorage.setItem('rove_cart', JSON.stringify(cart)); updateCartCount(); }
-function updateCartCount() {
-  const count = cart.reduce((s,i) => s + i.qty, 0);
-  const top = document.getElementById('cartCountTop');
-  if (top) top.textContent = count;
-  document.querySelectorAll('.cart-count').forEach(el => el.textContent = count);
-}
-
-function renderCart() {
-  const container = document.getElementById('cartItems');
-  const footer = document.getElementById('cartFooter');
-  if (cart.length === 0) {
-    container.innerHTML = '<p style="text-align:center; color:var(--text-muted); padding:48px 0;">Tu carrito está vacío</p>';
-    footer.style.display = 'none';
-    return;
-  }
-  footer.style.display = 'block';
-  let total = 0;
-  container.innerHTML = cart.map(item => {
-    total += item.price * item.qty;
-    return `<div class="cart-item">
-      <div class="cart-item-img ${item.imgClass || 'p1'}"><i class="fa-solid fa-bag-shopping"></i></div>
-      <div class="cart-item-info">
-        <h5>${item.name}</h5>
-        <div class="ci-price">Bs ${item.price.toFixed(2)}</div>
-        <div class="cart-item-qty">
-          <button onclick="updateQty(${item.id},-1)">-</button>
-          <span>${item.qty}</span>
-          <button onclick="updateQty(${item.id},1)">+</button>
-        </div>
-      </div>
-    </div>`;
-  }).join('');
-  document.getElementById('cartTotal').textContent = 'Bs ' + total.toFixed(2);
-}
-
-function checkoutWhatsApp() {
-  if (cart.length === 0) return;
-  let total = 0;
-  const lines = cart.map(i => {
-    total += i.price * i.qty;
-    return `• ${i.qty}x ${i.name} (Bs ${(i.price * i.qty).toFixed(2)})`;
-  }).join('%0A');
-  const msg = `Hola ROVE Store, me gustaría realizar el siguiente pedido:%0A${lines}%0A*Total estimado: Bs ${total.toFixed(2)}*`;
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
-}
-
-/* ── CONTACTO WHATSAPP ── */
-function handleContactWhatsApp(e) {
-  e.preventDefault();
-  const name = document.getElementById('c-name').value.trim();
-  const topic = document.getElementById('c-topic').value;
-  const msg = document.getElementById('c-msg').value.trim();
-  const text = `Hola ROVE Project, soy ${name}.%0A• Motivo: ${topic}%0A• Mensaje: ${msg}`;
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, '_blank');
-}
-
-/* ── TOAST & MODAL ── */
-function showToast(msg, type = 'success') {
-  const container = document.getElementById('toastContainer');
-  const toast = document.createElement('div');
-  toast.className = 'toast ' + type;
-  toast.textContent = msg;
-  container.appendChild(toast);
-  setTimeout(() => toast.remove(), 3500);
-}
-function closeModal() { document.getElementById('modalOverlay').classList.remove('open'); }
-</script>
-</body>
-</html>
+  letter-spacing: 1.5px; text
